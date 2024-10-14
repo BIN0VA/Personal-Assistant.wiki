@@ -14,6 +14,7 @@ $ python manage.py startapp pa_user
 $ python manage.py startapp pa_contacts
 $ python manage.py startapp pa_note
 $ python manage.py startapp pa_news
+$ python manage.py startapp pa_tag
 $ python manage.py makemigrations
 $ python manage.py collectstatic
 ```
